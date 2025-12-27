@@ -1,0 +1,23 @@
+# Visual Studio
+.vs/
+.vscode/
+
+# Unreal Engine
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+Windows/
+WindowsNoEditor/
+LinuxNoEditor/
+
+# Compiled files
+*.sln
+*.suo
+*.VC.db
+*.opensdf
+*.opendb
+*.sdf
+*.xcodeproj
+*.xcworkspace
